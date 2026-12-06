@@ -1,0 +1,53 @@
+# Deploys the website to GitHub Pages every time you push to the "main" branch.
+# No build step is needed: the site is plain HTML/CSS/JS.
+#
+# One-time setup in your repository:
+#   Settings → Pages → "Build and deployment" → Source: "GitHub Actions"
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch: # lets you run it manually from the "Actions" tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Collect only the public website files
+        run: |
+          mkdir _site
+          cp index.html 404.html robots.txt sitemap.xml _site/
+          cp -r assets _site/assets
+          # Keep a custom domain working if you added a CNAME file
+          if [ -f CNAME ]; then cp CNAME _site/CNAME; fi
+          # Stop GitHub from running Jekyll on the files
+          touch _site/.nojekyll
+
+      - name: Set up Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

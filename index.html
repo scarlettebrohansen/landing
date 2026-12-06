@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvet Noir | Official Creator Page</title>
+    <meta name="description" content="The official home of Velvet Noir – an independent adult content creator. Find official links, free promotional previews and subscription platforms. 18+ only." />
+    <meta name="theme-color" content="#0b0a10" />
+    <meta name="robots" content="index, follow" />
+    <meta name="rating" content="adult" />
+
+    <!-- Canonical URL placeholder: change to your real address (also in config.js, robots.txt, sitemap.xml) -->
+    <link rel="canonical" href="https://username.github.io/repository-name/" />
+
+    <!-- Open Graph / social sharing (kept in sync with config.js by main.js) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Velvet Noir" />
+    <meta property="og:title" content="Velvet Noir | Official Creator Page" />
+    <meta property="og:description" content="The official home of Velvet Noir – official links, free promotional previews and subscription platforms. 18+ only." />
+    <meta property="og:url" content="https://username.github.io/repository-name/" />
+    <meta property="og:image" content="https://username.github.io/repository-name/assets/images/social/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Velvet Noir | Official Creator Page" />
+    <meta name="twitter:description" content="The official home of Velvet Noir – official links, free promotional previews and subscription platforms. 18+ only." />
+    <meta name="twitter:image" content="https://username.github.io/repository-name/assets/images/social/og-image.jpg" />
+
+    <!-- Favicon: inlined as a data URI (source file: assets/images/icons/favicon.svg – re-inline or swap for a file link if you change it) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23d4306d%22/%3E%3Cstop offset=%221%22 stop-color=%22%23e8b86d%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%230b0a10%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2222%22 fill=%22none%22 stroke=%22url(%23g)%22 stroke-width=%224%22/%3E%3Cpath d=%22M24 41V23h9a6 6 0 0 1 0 12h-9%22 fill=%22none%22 stroke=%22url(%23g)%22 stroke-width=%224%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E" />
+
+    <!-- Structured data (public info only). Updated automatically from config.js -->
+    <script type="application/ld+json" id="ld-json">
+      {"@context":"https://schema.org","@type":"ProfilePage","name":"Velvet Noir | Official Creator Page","url":"https://username.github.io/repository-name/","mainEntity":{"@type":"Person","name":"Velvet Noir"}}
+    </script>
+
+    <!-- Applies the saved theme and hides the page until the age notice is ready (prevents a content flash) -->
+    <script>
+      (function () {
+        var d = document.documentElement;
+        try {
+          var t = localStorage.getItem("acl:theme");
+          if (t === "light" || t === "dark") d.setAttribute("data-theme", t);
+        } catch (e) {}
+        var ok = false;
+        try { ok = !!(localStorage.getItem("acl:age-confirmed") || sessionStorage.getItem("acl:age-confirmed")); } catch (e) {}
+        if (!ok) {
+          d.classList.add("age-pending");
+          // Safety net: never leave a blank screen if scripts fail to load
+          setTimeout(function () { d.classList.remove("age-pending"); }, 6000);
+        }
+      })();
+    </script>
+
+    <!-- Styles: all paths are RELATIVE on purpose (GitHub Pages project sites live in a sub-folder) -->
+    <link rel="stylesheet" href="assets/css/themes.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div id="page">
+      <header class="site-header" id="site-header">
+        <div class="container header__row">
+          <a class="brand" id="brand" href="#top" aria-label="Back to top"></a>
+          <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+            <ul id="nav-list" role="list"></ul>
+          </nav>
+          <div class="header__actions">
+            <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme"></button>
+            <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"></button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main" tabindex="-1">
+        <!-- A. HERO -->
+        <section class="hero" id="top" aria-label="Introduction">
+          <div class="hero__bg" id="hero-bg" aria-hidden="true"></div>
+          <div class="container hero__grid">
+            <div class="hero__content" id="hero-content"></div>
+            <div class="hero__portrait" id="hero-portrait"></div>
+          </div>
+        </section>
+
+        <!-- B. ABOUT -->
+        <section class="section" id="about" aria-labelledby="about-title"><div class="container" id="about-inner"></div></section>
+
+        <!-- C. CONTENT CATEGORIES -->
+        <section class="section section--alt" id="categories" aria-labelledby="categories-title"><div class="container" id="categories-inner"></div></section>
+
+        <!-- D. PREVIEW GALLERY -->
+        <section class="section" id="gallery" aria-labelledby="gallery-title">
+          <div class="container">
+            <div id="preview-head"></div>
+            <div id="gallery-root"></div>
+          </div>
+        </section>
+
+        <!-- E. SUBSCRIPTION PLATFORMS -->
+        <section class="section section--alt" id="platforms" aria-labelledby="platforms-title"><div class="container" id="platforms-inner"></div></section>
+
+        <!-- F. SOCIAL MEDIA -->
+        <section class="section" id="social" aria-labelledby="social-title"><div class="container" id="social-inner"></div></section>
+
+        <!-- G. CONTACT -->
+        <section class="section section--alt" id="contact" aria-labelledby="contact-title"><div class="container" id="contact-inner"></div></section>
+
+        <noscript>
+          <div class="container" style="padding:3rem 1.25rem">
+            <p>This website needs JavaScript to display its content and the 18+ notice. Please enable JavaScript in your browser. This website is for adults aged 18 and over only.</p>
+          </div>
+        </noscript>
+      </main>
+
+      <!-- H. FOOTER -->
+      <footer class="footer" id="footer"><div class="container" id="footer-inner"></div></footer>
+    </div>
+
+    <!-- Pop-ups (filled by JavaScript). Native <dialog> = built-in focus trapping. -->
+    <dialog class="age-gate" id="age-gate"></dialog>
+    <dialog class="lightbox" id="lightbox"></dialog>
+    <dialog class="legal" id="legal"></dialog>
+
+    <!--
+      Scripts: classic <script> tags (no build step, also work when index.html is opened from disk).
+      Order matters: utils → config → age-verification → gallery → main.
+    -->
+    <!-- SCRIPTS:START -->
+    <script type="module" src="/src/entry.ts"></script>
+    <!-- SCRIPTS:END -->
+  </body>
+</html>

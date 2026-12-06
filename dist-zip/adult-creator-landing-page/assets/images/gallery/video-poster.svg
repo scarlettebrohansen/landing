@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Placeholder video poster">
+<defs>
+<linearGradient id="g20" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1f24"/><stop offset="1" stop-color="#07060b"/></linearGradient>
+<radialGradient id="r20" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0ea5a4" stop-opacity=".85"/><stop offset="1" stop-color="#0ea5a4" stop-opacity="0"/></radialGradient>
+<radialGradient id="s20" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0abfc" stop-opacity=".7"/><stop offset="1" stop-color="#f0abfc" stop-opacity="0"/></radialGradient>
+<linearGradient id="f20" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g20)"/>
+<circle cx="256" cy="180" r="704" fill="url(#r20)"/>
+<circle cx="1088" cy="576" r="640" fill="url(#s20)"/>
+<g fill="none" stroke="#f0abfc" stroke-opacity=".22" stroke-width="1.5">
+<path d="M-20 503.99999999999994 C 384 324, 768 684, 1300 396.00000000000006"/>
+<path d="M-20 561.6 C 384 381.6, 768 741.6, 1300 453.6"/>
+<path d="M-20 619.2 C 384 439.2, 768 799.2, 1300 511.2"/>
+</g>
+<rect width="1280" height="720" fill="url(#f20)"/>
+</svg>
